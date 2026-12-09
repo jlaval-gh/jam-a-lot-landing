@@ -4,6 +4,7 @@
 
 ## Documentation & AI Access
 - [User Manual](https://jam-a-lot.org/manual.html): Complete user manual detailing playback controls, performance planning, chord charts, instrument mixer, custom rhythm styles, soloist AI, and microphone listening band.
+- Piano charts show braced treble and bass staves. Melody plays F-clef staff is off by default and works independently of Bass plays left hand. Written intros and endings follow key changes in playback and the text editor.
 - [Staff Editor Step-by-Step Guide](https://jam-a-lot.org/manual.html#staff-editor-guide): Recipes for adding, deleting, replacing a group of notes, changing pitch/length/timing, triplets, intro/pickup bars, and keyboard shortcuts.
 - [Chord Chart Editor Guide](https://jam-a-lot.org/manual.html#creating-editing-songs): Grid & text mode shorthand, repeats, endings, punches, meter changes, and private melodies.
 - [Rhythm Styles & Lab Guide](https://jam-a-lot.org/manual.html#rhythm-styles): Pattern editor, Microrhythm λ timing, and Rhythm Blend.
