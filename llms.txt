@@ -12,6 +12,7 @@
 - [Raw Markdown Manual](https://app.jam-a-lot.org/llms-full.txt): Complete unformatted Markdown text of the user manual for raw LLM ingestion.
 
 ## Key Capabilities & Features
+- **Search OpenRealB ↗** opens the current Library filter or Song Info title in a new tab, even with no library matches. Jam-a-Lot sends the query only when the player follows the link. It does not fetch or import charts.
 - **Classical I ending** in Plan → Structure lands once on the displayed tonic chord with bass, piano and a style-specific drum accent. Final chord overrides apply. Tonic Splash uses repeated strums.
 - **Automatic YouTube Music recordings**: Default-on lookup checks the selected tune and loaded personal collections while the app is visible, caches confident suggestions locally, preserves saved playable links, and skips uncertain results. Song Info → Song resources has the on/off control. No Google login or client API key is required.
 - **Contextual AI Sidebar & In-App Tool Help**: Every complex workstation tool (**Staff Editor**, **Chord Editor**, **Rhythm Style Lab**, and **Mix & EQ Studio**) embeds structured, step-by-step DOM reference context and an **i** Quick Guide button with deep manual links (`#staff-editor-guide`, `#creating-editing-songs`, `#rhythm-styles`, `#mix-eq-studio`) and a one-click **Copy AI prompt** button for Chrome Gemini, Edge Copilot, Brave Leo, and other browser AI sidebars.
