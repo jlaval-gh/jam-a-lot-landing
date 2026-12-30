@@ -26,6 +26,12 @@ Open **Song Info → Play Video**. In Song Resources, press **Play** on a saved 
 
 ### Staff Editor — Step-by-Step Melody & Note Editing Guide
 
+**Full score.** In Staff view, choose **Staff shows → Full score → Both**. Read Melody in treble clef, Piano RH and LH on a braced treble and bass pair, and Bass on its own staff an octave above sounding pitch. A two-hand lead sheet stored on Melody keeps its own grand staff.
+
+**Edit a part.** In **Toolbox → Staff Editor → Melody**, tunes with multiple written parts open in **Full score**. Choose **Part** to edit and hear one part. **Comping** holds both piano hands. Use **View → Staves** to isolate that part or show the full score. Bass alone shows concert pitch. The PDF follows the selected view.
+
+**Read a transcription.** Full score simplifies notation by default. Tiny timing differences and short release gaps can appear as a single rhythm while playback keeps the original timing. Select bars and use **Restore notation** to read more detail or **Simplify notation** to switch back.
+
 The **Staff Editor** (**Toolbox → Staff Editor**, or **Write melody** in Staff View) edits **Melody**, **Transcription**, and **Bass patterns** from one score workspace. Each workstation editor (**Staff Editor**, **Chord Editor**, **Rhythm Style Lab**, **Mix & EQ Studio**) also provides an **i** Quick Guide button in its header with these step-by-step recipes, deep manual links (`https://jam-a-lot.org/manual.html#staff-editor-guide`), and embedded context for browser AI sidebars:
 
 - **Add a note**: Press `N` (or click the **+** Add tool), pick a length with `3`–`7` (`3`=16th, `4`=8th, `5`=quarter, `6`=half, `7`=whole), then click the staff at the desired pitch and beat. Press `Esc` or `N` to return to Select.
