@@ -30,7 +30,7 @@ Open **Song Info → Play Video**. In Song Resources, press **Play** on a saved 
 
 **Edit a part.** In **Toolbox → Staff Editor → Melody**, tunes with multiple written parts open in **Full score**. Choose **Part** to edit and hear one part. **Comping** holds both piano hands. Use **View → Staves** to isolate that part or show the full score. Bass alone shows concert pitch. The PDF follows the selected view.
 
-**Read a transcription.** Full score simplifies notation by default. Tiny timing differences and short release gaps can appear as a single rhythm while playback keeps the original timing. Select bars and use **Restore notation** to read more detail or **Simplify notation** to switch back.
+**Read a transcription.** Full score simplifies notation by default. Tiny timing differences and short release gaps can appear as a single rhythm while playback keeps the original timing. Select bars and use **Restore notation** to read more detail or **Simplify notation** to switch back. When you import a JSON chart, marked grace notes stay small and take no time from the written beat. Simplified notation uses tied eighths to show beat three in syncopated 4/4 runs.
 
 The **Staff Editor** (**Toolbox → Staff Editor**, or **Write melody** in Staff View) edits **Melody**, **Transcription**, and **Bass patterns** from one score workspace. Each workstation editor (**Staff Editor**, **Chord Editor**, **Rhythm Style Lab**, **Mix & EQ Studio**) also provides an **i** Quick Guide button in its header with these step-by-step recipes, deep manual links (`https://jam-a-lot.org/manual.html#staff-editor-guide`), and embedded context for browser AI sidebars:
 
