@@ -10,6 +10,8 @@ Bossa, Salsa and Bolero fills use brief cross-stick/timbale cues, eighth-note ch
 
 The Chord Editor’s Time signature selector includes 2/4 in text and grid modes. Text mode updates `Time:`; Save Changes applies it. Grid edits preserve chord proportions and explicit one-bar meter overrides. Import previews show the meter. Bossa Nova fits its full accompaniment and final pickup into each two-beat bar at the displayed quarter-note BPM; a punch at `2.5` means & of 2.
 
+In Form, Solos, In between solos and Head out, write xN after a section label for 1–64 passes. With Solo rounds enabled, `Solos: solo x4` plays an eight-bar section four times for 32 bars per chorus. Internal repeats apply each time. Tempo commands match whole words, so “Theme returns” keeps the current speed and “rit.” slows the band.
+
 ### Practice Video — slow down and repeat a phrase
 
 Open **Song Info → Play Video**. In Song Resources, press **Play** on a saved or discovered YouTube version to open the same controls; saved links stay unloaded until you open them. Song Info opens the saved video or canonical recording for the current tune; for an unlinked original, attach a YouTube link in the inline bar. Press **Play video** or the video's own Play button to begin.
